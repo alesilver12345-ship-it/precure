@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>♡ Smile Precure! ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BIENVENIDA -->
+
+    <div id="bienvenida">
+        <div class="corazon-grande">♡</div>
+        <h1>Bienvenido al mundo mágico</h1>
+        <p>✧ Smile Precure! ✧</p>
+        <div class="barra-carga"></div>
+    </div>
+
+    <!-- MENÚ -->
+
+    <header>
+        <nav>
+            <div class="logo">♡ SMILE PRECURE!</div>
+
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#personajes">Personajes</a></li>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+                <li><a href="#test">Test</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+
+        <section class="hero" id="inicio">
+
+            <p class="tag">✧ MAGICAL GIRLS ✧</p>
+
+            <h1>Smile Precure!</h1>
+
+            <p>Un mundo lleno de sonrisas, amistad y magia.</p>
+
+            <img src="imagenes/portada.webp"
+                 class="portada"
+                 alt="Smile Precure">
+
+            <a href="#personajes" class="boton">
+                ♡ Descubrir la magia
+            </a>
+
+        </section>
+
+        <!-- PERSONAJES -->
+
+        <section id="personajes">
+
+            <h2>♡ Nuestras heroínas ♡</h2>
+
+            <p class="subtitulo">
+                Toca un personaje para conocerlo.
+            </p>
+
+            <div class="contenedor-tarjetas">
+
+                <article class="tarjeta happy"
+                         onclick="verPersonaje(this)">
+
+                    <div class="icono">♡</div>
+                    <h3>Cure Happy</h3>
+
+                    <img src="imagenes/happy.png"
+                         alt="Cure Happy">
+
+                    <p class="info" hidden>
+                        Miyuki es alegre, optimista y ama
+                        los cuentos de hadas.
+                    </p>
+
+                </article>
+
+                <article class="tarjeta sunny"
+                         onclick="verPersonaje(this)">
+
+                    <div class="icono">☀</div>
+                    <h3>Cure Sunny</h3>
+
+                    <img src="imagenes/sunny.png"
+                         alt="Cure Sunny">
+
+                    <p class="info" hidden>
+                        Akane es divertida, energética
+                        y le encanta el voleibol.
+                    </p>
+
+                </article>
+
+                <article class="tarjeta peace"
+                         onclick="verPersonaje(this)">
+
+                    <div class="icono">☆</div>
+                    <h3>Cure Peace</h3>
+
+                    <img src="imagenes/peace.png"
+                         alt="Cure Peace">
+
+                    <p class="info" hidden>
+                        Yayoi es creativa, dulce
+                        y le encanta dibujar.
+                    </p>
+
+                </article>
+
+                <article class="tarjeta march"
+                         onclick="verPersonaje(this)">
+
+                    <div class="icono">✿</div>
+                    <h3>Cure March</h3>
+
+                    <img src="imagenes/march.png"
+                         alt="Cure March">
+
+                    <p class="info" hidden>
+                        Nao es valiente, deportiva
+                        y protege a sus seres queridos.
+                    </p>
+
+                </article>
+
+                <article class="tarjeta beauty"
+                         onclick="verPersonaje(this)">
+
+                    <div class="icono">❄</div>
+                    <h3>Cure Beauty</h3>
+
+                    <img src="imagenes/beauty.png"
+                         alt="Cure Beauty">
+
+                    <p class="info" hidden>
+                        Reika es inteligente, tranquila
+                        y muy responsable.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- HISTORIA -->
+
+        <section id="historia">
+
+            <h2>✧ Una historia mágica ✧</h2>
+
+            <p class="texto-historia">
+                Cinco chicas reciben poderes mágicos
+                gracias a una pequeña hada llamada Candy.
+                Juntas se convierten en las Pretty Cure
+                y luchan para proteger la felicidad,
+                la esperanza y las sonrisas del mundo.
+            </p>
+
+        </section>
+
+        <!-- CURIOSIDADES -->
+
+        <section id="curiosidades">
+
+            <h2>☆ Curiosidades mágicas ☆</h2>
+
+            <p id="dato-curioso" class="caja-magica">
+                ¡Descubre los secretos de Smile Precure!
+            </p>
+
+            <button class="boton"
+                    onclick="mostrarCuriosidad()">
+                ✧ Descubrir curiosidad
+            </button>
+
+        </section>
+
+        <!-- TEST -->
+
+        <section id="test">
+
+            <h2>♡ ¿Qué personaje eres? ♡</h2>
+
+            <div class="caja-magica">
+
+                <p id="pregunta">
+                    ¿Qué actividad disfrutas más?
+                </p>
+
+                <div id="respuestas"></div>
+
+                <p id="resultado-test"></p>
+
+                <button id="reiniciar-test"
+                        class="boton"
+                        onclick="reiniciarTest()"
+                        hidden>
+                    Volver a jugar
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+        ♡ Smile Precure! · Fan page ♡
+    </footer>
+
+    <!-- ESTRELLAS -->
+
+    <div class="estrellas" aria-hidden="true">
+        <span>✧</span>
+        <span>♡</span>
+        <span>☆</span>
+        <span>✿</span>
+        <span>✧</span>
+        <span>♡</span>
+    </div>
+
+    <!-- MÚSICA -->
+
+    <audio id="musica"
+           src="musica/smile.mp3"
+           loop>
+    </audio>
+
+    <button id="boton-musica"
+            onclick="controlarMusica()">
+        ♫ Activar música
+    </button>
+
+    <!-- MODO OSCURO -->
+
+    <button id="boton-tema"
+            onclick="cambiarTema()">
+        ☾ Modo nocturno
+    </button>
+
+    <!-- FUNCIONES JAVASCRIPT -->
+
+    <script>
+
+        // DESCRIPCIONES
+
+        function verPersonaje(tarjeta) {
+            const info = tarjeta.querySelector(".info");
+            info.hidden = !info.hidden;
+        }
+
+        // MÚSICA
+
+        const musica = document.getElementById("musica");
+
+        musica.volume = 0.3;
+
+        async function controlarMusica() {
+
+            const boton = document.getElementById("boton-musica");
+
+            if (musica.paused) {
+
+                try {
+                    await musica.play();
+                    boton.textContent = "Ⅱ Pausar música";
+                } catch {
+                    alert("Revisa el archivo musica/smile.mp3");
+                }
+
+            } else {
+
+                musica.pause();
+                boton.textContent = "♫ Activar música";
+
+            }
+
+        }
+
+        // MODO OSCURO
+
+        function cambiarTema() {
+
+            document.body.classList.toggle("modo-oscuro");
+
+            document.getElementById("boton-tema").textContent =
+                document.body.classList.contains("modo-oscuro")
+                ? "☀ Modo claro"
+                : "☾ Modo nocturno";
+
+        }
+
+        // CURIOSIDADES
+
+        const curiosidades = [
+            "Smile Precure se estrenó en Japón en 2012.",
+            "El equipo principal tiene cinco heroínas.",
+            "Candy es una pequeña hada del reino de Märchenland.",
+            "Cure Sunny utiliza el poder del fuego.",
+            "Cure Peace tiene poderes eléctricos.",
+            "Cure Beauty utiliza poderes de hielo.",
+            "Glitter Force es una adaptación de Smile Precure."
+        ];
+
+        let numeroCuriosidad = 0;
+
+        function mostrarCuriosidad() {
+
+            document.getElementById("dato-curioso").textContent =
+                curiosidades[numeroCuriosidad];
+
+            numeroCuriosidad =
+                (numeroCuriosidad + 1) % curiosidades.length;
+
+        }
+
+        // TEST DE PERSONALIDAD
+
+        const preguntas = [
+            {
+                texto: "¿Qué actividad disfrutas más?",
+                opciones: [
+                    "Leer cuentos",
+                    "Jugar voleibol",
+                    "Dibujar",
+                    "Practicar deportes",
+                    "Aprender cosas nuevas"
+                ]
+            },
+            {
+                texto: "¿Cuál es tu color favorito?",
+                opciones: [
+                    "Rosa",
+                    "Naranja",
+                    "Amarillo",
+                    "Verde",
+                    "Azul"
+                ]
+            },
+            {
+                texto: "¿Cómo te describirías?",
+                opciones: [
+                    "Optimista",
+                    "Energético",
+                    "Creativo",
+                    "Valiente",
+                    "Tranquilo"
+                ]
+            }
+        ];
+
+        const nombres = [
+            "Cure Happy ♡",
+            "Cure Sunny ☀",
+            "Cure Peace ☆",
+            "Cure March ✿",
+            "Cure Beauty ❄"
+        ];
+
+        let puntos = [0, 0, 0, 0, 0];
+        let preguntaActual = 0;
+
+        function cargarPregunta() {
+
+            const contenedor =
+                document.getElementById("respuestas");
+
+            contenedor.innerHTML = "";
+
+            if (preguntaActual >= preguntas.length) {
+
+                const ganador =
+                    puntos.indexOf(Math.max(...puntos));
+
+                document.getElementById("pregunta").textContent =
+                    "¡Tu personaje es!";
+
+                document.getElementById("resultado-test").textContent =
+                    nombres[ganador];
+
+                document.getElementById("reiniciar-test").hidden =
+                    false;
+
+                return;
+
+            }
+
+            const pregunta = preguntas[preguntaActual];
+
+            document.getElementById("pregunta").textContent =
+                pregunta.texto;
+
+            pregunta.opciones.forEach((opcion, i) => {
+
+                const boton = document.createElement("button");
+
+                boton.textContent = opcion;
+                boton.className = "opcion-test";
+
+                boton.onclick = function() {
+                    puntos[i]++;
+                    preguntaActual++;
+                    cargarPregunta();
+                };
+
+                contenedor.appendChild(boton);
+
+            });
+
+        }
+
+        function reiniciarTest() {
+
+            puntos = [0, 0, 0, 0, 0];
+            preguntaActual = 0;
+
+            document.getElementById("resultado-test").textContent =
+                "";
+
+            document.getElementById("reiniciar-test").hidden =
+                true;
+
+            cargarPregunta();
+
+        }
+
+        cargarPregunta();
+
+    </script>
+
+</body>
+</html>
